@@ -1,0 +1,7 @@
+README.md
+setup.py
+spark_audit_module.py
+spark_audit_module.egg-info/PKG-INFO
+spark_audit_module.egg-info/SOURCES.txt
+spark_audit_module.egg-info/dependency_links.txt
+spark_audit_module.egg-info/top_level.txt

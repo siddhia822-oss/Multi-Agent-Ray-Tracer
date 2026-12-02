@@ -1,0 +1,8 @@
+numpy
+pandas
+patsy
+statsmodels
+scikit-learn
+numba
+h5py
+matplotlib

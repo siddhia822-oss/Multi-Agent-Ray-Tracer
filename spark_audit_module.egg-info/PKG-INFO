@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: spark_audit_module
+Version: 1.0
+Summary: PySpark rendering audit module for Assignment 59
+Dynamic: summary
